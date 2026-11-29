@@ -1,0 +1,38 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>대출이자 계산기 - 원리금균등·원금균등·만기일시 월 상환액과 상환표</title>
+<meta name="description" content="대출금, 금리, 기간을 넣으면 원리금균등, 원금균등, 만기일시 상환 방식별 월 상환액, 총이자, 회차별 상환 스케줄을 계산합니다.">
+<link rel="canonical" href="https://k-stockreplay.pe.kr/calc/loan.html">
+<meta property="og:type" content="website"><meta property="og:title" content="대출이자 계산기 - 원리금균등·원금균등·만기일시 월 상환액과 상환표"><meta property="og:description" content="대출금, 금리, 기간을 넣으면 원리금균등, 원금균등, 만기일시 상환 방식별 월 상환액, 총이자, 회차별 상환 스케줄을 계산합니다."><meta property="og:url" content="https://k-stockreplay.pe.kr/calc/loan.html"><meta property="og:locale" content="ko_KR">
+<link rel="icon" href="/favicon.png"><link rel="stylesheet" href="/calc/calc.css?v=20261129">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "대출이자 계산기", "url": "https://k-stockreplay.pe.kr/calc/loan.html", "applicationCategory": "FinanceApplication", "operatingSystem": "All", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "description": "대출금, 금리, 기간을 넣으면 원리금균등, 원금균등, 만기일시 상환 방식별 월 상환액, 총이자, 회차별 상환 스케줄을 계산합니다."}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "은행 계산과 조금 달라요.", "acceptedAnswer": {"@type": "Answer", "text": "은행은 실제 일수(일할 계산)로 이자를 매기는 경우가 많아 몇백 원 차이가 날 수 있습니다."}}, {"@type": "Question", "name": "거치 기간이 뭔가요?", "acceptedAnswer": {"@type": "Answer", "text": "원금은 갚지 않고 이자만 내는 기간입니다. 거치가 끝나면 남은 기간 동안 원금을 나눠 갚습니다."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "생활계산기", "item": "https://k-stockreplay.pe.kr/calc/"}, {"@type": "ListItem", "position": 2, "name": "대출이자 계산기", "item": "https://k-stockreplay.pe.kr/calc/loan.html"}]}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YEKR07QKCH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-YEKR07QKCH');</script></head><body>
+<header class="top"><div class="in"><a class="logo" href="/calc/"><b>생활</b>계산기</a><nav><a href="/calc/">전체 계산기</a><a href="/">K-STOCKREPLAY</a></nav></div></header>
+<main><div class="crumb"><a href="/calc/">생활계산기</a> › 금융·대출</div>
+<h1>대출이자 계산기</h1><p class="desc">상환 방식을 바꿔보면 총이자가 얼마나 달라지는지 바로 비교할 수 있습니다.</p>
+<div class="card"><div class="tabs" id="mode"><button type="button" data-v="eq" class="on">원리금균등</button><button type="button" data-v="pr">원금균등</button><button type="button" data-v="bl">만기일시</button></div><div class="row"><label for="amt">대출금액</label><div class="field"><input id="amt" class="money" inputmode="numeric" value="100,000,000"><span class="u">원</span></div><div class="hint" data-hint="amt"></div><div class="chips" data-for="amt"><button type="button" data-v="10000000">1천만</button><button type="button" data-v="50000000">5천만</button><button type="button" data-v="100000000">1억</button><button type="button" data-v="300000000">3억</button><button type="button" data-add="10000000">+1천만</button></div></div><div class="g3"><div class="row"><label for="rate">연 금리</label><div class="field"><input id="rate" type="number" inputmode="decimal" step="0.01" value="4.5" ><span class="u">%</span></div></div><div class="row"><label for="yrs">대출 기간</label><div class="field"><input id="yrs" type="number" inputmode="decimal" step="1" value="30" min="1"><span class="u">년</span></div></div><div class="row"><label for="grace">거치 기간</label><div class="field"><input id="grace" type="number" inputmode="decimal" step="1" value="0" min="0"><span class="u">년</span></div></div></div><div class="result" id="res" aria-live="polite"></div><div class="sched" id="sched"></div></div>
+<section class="info"><h2>상환 방식 비교</h2><ul><li><b>원리금균등</b>: 매달 같은 금액을 냅니다. 초반엔 이자 비중이 큽니다. 주택담보대출에서 가장 많이 씁니다.</li><li><b>원금균등</b>: 원금을 똑같이 나눠 갚아 첫 달 부담이 크지만 총이자가 가장 적습니다.</li><li><b>만기일시</b>: 매달 이자만 내고 만기에 원금을 한꺼번에 갚습니다. 총이자가 가장 큽니다.</li></ul>
+<p>원리금균등 월 상환액 = 원금 × 월이율 × (1+월이율)<sup>개월수</sup> ÷ ((1+월이율)<sup>개월수</sup> − 1)</p>
+<h2>자주 묻는 질문</h2><div class="faq"><details><summary>은행 계산과 조금 달라요.</summary><p>은행은 실제 일수(일할 계산)로 이자를 매기는 경우가 많아 몇백 원 차이가 날 수 있습니다.</p></details><details><summary>거치 기간이 뭔가요?</summary><p>원금은 갚지 않고 이자만 내는 기간입니다. 거치가 끝나면 남은 기간 동안 원금을 나눠 갚습니다.</p></details></div>
+<h2>함께 쓰는 계산기</h2><div class="rel"><a href="/calc/savings.html">예금 적금 이자 계산기</a><a href="/calc/jeonse.html">전월세 전환 계산기</a><a href="/calc/dividend.html">배당금 계산기</a><a href="/calc/percent.html">퍼센트 계산기</a></div></section></main>
+<footer>계산 결과는 참고용이며 실제 금액은 회사·기관의 기준에 따라 다를 수 있습니다. 요율·기준은 2026년 11월 기준으로 반영했습니다.<br>© K-STOCKREPLAY 생활계산기</footer>
+<script src="/calc/calc.js?v=20261129"></script>
+<script>function calc(){
+ var P=v('amt'), r=v('rate')/100/12, n=Math.round(v('yrs')*12), g=Math.min(Math.round(v('grace')*12),Math.max(n-1,0)), mode=$('mode').dataset.val||'eq';
+ if(!P||!n){setHTML('res','');setHTML('sched','');return;}
+ var bal=P, tot=0, rowsH='', first=0, last=0, m=n-g;
+ var pmt = r? P*r*Math.pow(1+r,m)/(Math.pow(1+r,m)-1) : P/m;
+ for(var k=1;k<=n;k++){
+  var it=bal*r, pr=0;
+  if(k>g){ if(mode==='eq') pr=pmt-it; else if(mode==='pr') pr=P/m; else pr=(k===n?bal:0); }
+  if(k===n) pr=bal;
+  var pay=pr+it; bal-=pr; tot+=it; if(k===1)first=pay; if(k===g+1)last=pay;
+  if(n<=600) rowsH+='<tr><td>'+k+'</td><td>'+won(pay)+'</td><td>'+won(pr)+'</td><td>'+won(it)+'</td><td>'+won(Math.max(bal,0))+'</td></tr>';
+ }
+ var name={eq:'원리금균등',pr:'원금균등',bl:'만기일시'}[mode];
+ var head = mode==='eq'?'매월 상환액':(mode==='pr'?'첫 달 상환액':'매월 이자');
+ var main = mode==='eq'?(g?last:first):first;
+ setHTML('res','<div class="lbl">'+head+(g&&mode==='eq'?' (거치 후)':'')+'</div><div class="big">'+won(main)+'</div><div class="sub">'+name+' · 총이자 '+won(tot)+'</div><div class="list">'+rows([['대출원금',won(P)],['총 이자',won(tot)],['총 상환액',won(P+tot),1]])+(g?'<div><span>거치 기간 월 이자</span><b>'+won(P*r)+'</b></div>':'')+'</div>');
+ setHTML('sched','<table class="t"><tr><th>회차</th><th>상환금</th><th>원금</th><th>이자</th><th>잔액</th></tr>'+rowsH+'</table>');
+}</script></body></html>

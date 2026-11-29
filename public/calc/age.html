@@ -1,0 +1,26 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>만 나이 계산기 - 생년월일로 만 나이, 연 나이, 띠, 다음 생일까지</title>
+<meta name="description" content="생년월일을 넣으면 오늘 기준 만 나이, 연 나이, 세는 나이와 띠, 다음 생일까지 남은 날을 계산합니다. 2023년 6월부터 법적 나이는 만 나이입니다.">
+<link rel="canonical" href="https://k-stockreplay.pe.kr/calc/age.html">
+<meta property="og:type" content="website"><meta property="og:title" content="만 나이 계산기 - 생년월일로 만 나이, 연 나이, 띠, 다음 생일까지"><meta property="og:description" content="생년월일을 넣으면 오늘 기준 만 나이, 연 나이, 세는 나이와 띠, 다음 생일까지 남은 날을 계산합니다. 2023년 6월부터 법적 나이는 만 나이입니다."><meta property="og:url" content="https://k-stockreplay.pe.kr/calc/age.html"><meta property="og:locale" content="ko_KR">
+<link rel="icon" href="/favicon.png"><link rel="stylesheet" href="/calc/calc.css?v=20261129">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "만 나이 계산기", "url": "https://k-stockreplay.pe.kr/calc/age.html", "applicationCategory": "FinanceApplication", "operatingSystem": "All", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "description": "생년월일을 넣으면 오늘 기준 만 나이, 연 나이, 세는 나이와 띠, 다음 생일까지 남은 날을 계산합니다. 2023년 6월부터 법적 나이는 만 나이입니다."}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "초등학교 입학이나 술·담배 구매도 만 나이인가요?", "acceptedAnswer": {"@type": "Answer", "text": "초등학교 입학은 만 나이 기준이고, 술·담배 구매는 청소년보호법상 연 나이(19세가 되는 해 1월 1일부터) 기준입니다."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "생활계산기", "item": "https://k-stockreplay.pe.kr/calc/"}, {"@type": "ListItem", "position": 2, "name": "만 나이 계산기", "item": "https://k-stockreplay.pe.kr/calc/age.html"}]}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YEKR07QKCH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-YEKR07QKCH');</script></head><body>
+<header class="top"><div class="in"><a class="logo" href="/calc/"><b>생활</b>계산기</a><nav><a href="/calc/">전체 계산기</a><a href="/">K-STOCKREPLAY</a></nav></div></header>
+<main><div class="crumb"><a href="/calc/">생활계산기</a> › 생활·건강</div>
+<h1>만 나이 계산기</h1><p class="desc">2023년 6월 28일부터 법령·계약·공문서의 나이는 모두 만 나이로 통일됐습니다.</p>
+<div class="card"><div class="g2"><div class="row"><label for="b">생년월일</label><div class="field"><input id="b" type="date" class="date" value="1990-05-15"></div></div><div class="row"><label for="t">기준일</label><div class="field"><input id="t" type="date" class="date"></div></div></div><div class="result" id="res" aria-live="polite"></div></div>
+<section class="info"><h2>나이 계산 방법</h2><ul><li><b>만 나이</b>: 태어난 날 0세, 생일마다 1세씩 더함 (법적 나이)</li><li><b>연 나이</b>: 올해 연도 − 출생 연도 (청소년보호법, 병역법 등 일부 법률에서 사용)</li><li><b>세는 나이</b>: 태어나자마자 1세, 해가 바뀌면 1세 더함</li></ul>
+<h2>자주 묻는 질문</h2><div class="faq"><details><summary>초등학교 입학이나 술·담배 구매도 만 나이인가요?</summary><p>초등학교 입학은 만 나이 기준이고, 술·담배 구매는 청소년보호법상 연 나이(19세가 되는 해 1월 1일부터) 기준입니다.</p></details></div>
+<h2>함께 쓰는 계산기</h2><div class="rel"><a href="/calc/dday.html">날짜 계산기 (디데이)</a><a href="/calc/bmi.html">BMI 계산기</a><a href="/calc/leave.html">연차 계산기</a><a href="/calc/percent.html">퍼센트 계산기</a></div></section></main>
+<footer>계산 결과는 참고용이며 실제 금액은 회사·기관의 기준에 따라 다를 수 있습니다. 요율·기준은 2026년 11월 기준으로 반영했습니다.<br>© K-STOCKREPLAY 생활계산기</footer>
+<script src="/calc/calc.js?v=20261129"></script>
+<script>function calc(){
+ var b=pd($('b').value), t=pd($('t').value); if(!b||!t){setHTML('res','');return;}
+ var a=t.getFullYear()-b.getFullYear(); if(t.getMonth()<b.getMonth()||(t.getMonth()===b.getMonth()&&t.getDate()<b.getDate()))a--;
+ var nb=new Date(t.getFullYear(),b.getMonth(),b.getDate()); if(nb<t)nb.setFullYear(nb.getFullYear()+1);
+ var z='원숭이닭개돼지쥐소호랑이토끼용뱀말양'.match(/원숭이|닭|개|돼지|쥐|소|호랑이|토끼|용|뱀|말|양/g)[b.getFullYear()%12];
+ setHTML('res','<div class="lbl">만 나이</div><div class="big">'+a+'세</div><div class="sub">'+z+'띠 · 태어난 지 '+dd(b,t).toLocaleString()+'일째</div><div class="list">'+rows([['연 나이 (기준연도 − 출생연도)',(t.getFullYear()-b.getFullYear())+'세'],['세는 나이',(t.getFullYear()-b.getFullYear()+1)+'세'],['다음 생일',dd(t,nb)===0?'오늘!':'D-'+dd(t,nb)]])+'</div>');
+}</script></body></html>

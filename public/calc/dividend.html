@@ -1,0 +1,24 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>배당금 계산기 - 세후 배당금, 배당수익률, 월 배당 목표 투자금</title>
+<meta name="description" content="주가와 주당 배당금, 보유 주식 수를 넣으면 배당소득세 15.4%를 뺀 세후 배당금과 배당수익률, 원하는 월 배당을 받기 위한 필요 투자금을 계산합니다.">
+<link rel="canonical" href="https://k-stockreplay.pe.kr/calc/dividend.html">
+<meta property="og:type" content="website"><meta property="og:title" content="배당금 계산기 - 세후 배당금, 배당수익률, 월 배당 목표 투자금"><meta property="og:description" content="주가와 주당 배당금, 보유 주식 수를 넣으면 배당소득세 15.4%를 뺀 세후 배당금과 배당수익률, 원하는 월 배당을 받기 위한 필요 투자금을 계산합니다."><meta property="og:url" content="https://k-stockreplay.pe.kr/calc/dividend.html"><meta property="og:locale" content="ko_KR">
+<link rel="icon" href="/favicon.png"><link rel="stylesheet" href="/calc/calc.css?v=20261129">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "배당금 계산기", "url": "https://k-stockreplay.pe.kr/calc/dividend.html", "applicationCategory": "FinanceApplication", "operatingSystem": "All", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "description": "주가와 주당 배당금, 보유 주식 수를 넣으면 배당소득세 15.4%를 뺀 세후 배당금과 배당수익률, 원하는 월 배당을 받기 위한 필요 투자금을 계산합니다."}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "분기배당은 어떻게 넣나요?", "acceptedAnswer": {"@type": "Answer", "text": "1년 동안 받는 배당금을 모두 더한 금액(분기 배당 × 4)을 주당 연 배당금에 넣으면 됩니다."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "생활계산기", "item": "https://k-stockreplay.pe.kr/calc/"}, {"@type": "ListItem", "position": 2, "name": "배당금 계산기", "item": "https://k-stockreplay.pe.kr/calc/dividend.html"}]}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YEKR07QKCH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-YEKR07QKCH');</script></head><body>
+<header class="top"><div class="in"><a class="logo" href="/calc/"><b>생활</b>계산기</a><nav><a href="/calc/">전체 계산기</a><a href="/">K-STOCKREPLAY</a></nav></div></header>
+<main><div class="crumb"><a href="/calc/">생활계산기</a> › 금융·대출</div>
+<h1>배당금 계산기</h1><p class="desc">보유 주식의 연간 세후 배당금과 배당수익률을 계산합니다.</p>
+<div class="card"><div class="g2"><div class="row"><label for="price">현재 주가</label><div class="field"><input id="price" class="money" inputmode="numeric" value="60,000"><span class="u">원</span></div></div><div class="row"><label for="dps">주당 연 배당금</label><div class="field"><input id="dps" class="money" inputmode="numeric" value="1,500"><span class="u">원</span></div></div></div><div class="row"><label for="qty">보유 주식 수</label><div class="field"><input id="qty" type="number" inputmode="decimal" step="1" value="100" min="0"><span class="u">주</span></div></div><div class="row"><label for="goal">목표 월 배당금 (세후)</label><div class="field"><input id="goal" class="money" inputmode="numeric" value="1,000,000"><span class="u">원</span></div><div class="hint" data-hint="goal"></div><div class="chips" data-for="goal"><button type="button" data-v="500000">50만</button><button type="button" data-v="1000000">100만</button><button type="button" data-v="2000000">200만</button></div></div><div class="result" id="res" aria-live="polite"></div></div>
+<section class="info"><h2>배당 계산 방법</h2><ul><li>배당수익률 = 주당 배당금 ÷ 주가 × 100</li><li>세후 배당금 = 주당 배당금 × 주식 수 × (1 − 15.4%)</li><li>목표 투자금 = 목표 연 배당금(세후) ÷ 0.846 ÷ 배당수익률</li></ul>
+<h2>자주 묻는 질문</h2><div class="faq"><details><summary>분기배당은 어떻게 넣나요?</summary><p>1년 동안 받는 배당금을 모두 더한 금액(분기 배당 × 4)을 주당 연 배당금에 넣으면 됩니다.</p></details></div>
+<h2>함께 쓰는 계산기</h2><div class="rel"><a href="/calc/savings.html">예금 적금 이자 계산기</a><a href="/calc/percent.html">퍼센트 계산기</a><a href="/calc/loan.html">대출이자 계산기</a><a href="/calc/vat.html">부가세 계산기</a></div></section></main>
+<footer>계산 결과는 참고용이며 실제 금액은 회사·기관의 기준에 따라 다를 수 있습니다. 요율·기준은 2026년 11월 기준으로 반영했습니다.<br>© K-STOCKREPLAY 생활계산기</footer>
+<script src="/calc/calc.js?v=20261129"></script>
+<script>function calc(){
+ var p=v('price'), d=v('dps'), q=v('qty'), y=p?d/p:0, g=v('goal');
+ var gross=d*q, tax=Math.floor(gross*0.154/10)*10, net=gross-tax, need=y? g*12/(1-0.154)/y : 0;
+ setHTML('res','<div class="lbl">연 세후 배당금</div><div class="big">'+won(net)+'</div><div class="sub">배당수익률 '+(y*100).toFixed(2)+'% · 월 평균 '+won(net/12)+'</div><div class="list">'+rows([['투자 원금',won(p*q)],['세전 배당금',won(gross)],['배당소득세 (15.4%)','-'+won(tax)],['월 '+won(g)+' 받으려면',won(need)+' 필요',1]])+'</div><div class="note">연 금융소득(이자+배당)이 2,000만원을 넘으면 종합과세 대상이 될 수 있습니다.</div>');
+}</script></body></html>
