@@ -1,48 +1,14 @@
 {
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-02T17:04:36.833Z",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-03T21:13:23.417Z",
   "summary": {
-    "newEvents": 2,
+    "newEvents": 0,
     "importantFacts": 0,
     "dividendEvents": 0,
     "relationChanges": 0
   },
-  "newToday": [
-    {
-      "id": "20261202000450",
-      "ticker": "066970",
-      "companyName": "엘앤에프",
-      "type": "DISCLOSURE",
-      "title": "[기재정정]주요사항보고서(전환사채권발행결정)",
-      "time": "",
-      "sentiment": "MIXED",
-      "meaning": "자금조달(증자/CB/BW) 결정 - 주식 물량 증가로 단기 악재일 수 있으나 조달 목적에 따라 다름"
-    },
-    {
-      "id": "20261202000448",
-      "ticker": "443670",
-      "companyName": "에스피소프트",
-      "type": "DISCLOSURE",
-      "title": "주요사항보고서(자기주식취득결정)",
-      "time": "",
-      "sentiment": "POSITIVE",
-      "meaning": "자사주 매입 결정 - 대체로 주가 부양 목적의 긍정적 신호"
-    }
-  ],
-  "myStockRadar": [
-    {
-      "ticker": "066970",
-      "companyName": "엘앤에프",
-      "changeCount": 1,
-      "level": "ORANGE"
-    },
-    {
-      "ticker": "443670",
-      "companyName": "에스피소프트",
-      "changeCount": 1,
-      "level": "ORANGE"
-    }
-  ],
+  "newToday": [],
+  "myStockRadar": [],
   "upcoming": {
     "tomorrow": {
       "dividend": 0,
