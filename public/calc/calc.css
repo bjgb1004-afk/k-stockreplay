@@ -64,3 +64,11 @@ table.t th{background:#f9fafb;text-align:center;font-weight:600;position:sticky;
 .hubh{font-size:16px;margin:22px 0 10px;color:var(--s)}
 footer{max-width:720px;margin:0 auto;padding:4px 16px 40px;color:var(--m);font-size:12px}
 @media(max-width:480px){h1{font-size:21px}.result .big{font-size:26px}.g3 .field input{font-size:16px}.row>label,.lb{font-size:13px}}
+.embedlink{display:none}
+html.embed body{background:#fff}
+html.embed .top,html.embed .crumb,html.embed .desc,html.embed .info,html.embed footer{display:none}
+html.embed main{padding:6px 2px 10px}
+html.embed h1{font-size:18px;margin:0 0 10px}
+html.embed .card{border:0;padding:4px 2px}
+html.embed .embedlink{display:block;text-align:right;font-size:13px;margin:6px 4px 0}
+html.embed .embedlink a{color:#4e5968}
