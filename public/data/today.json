@@ -1,27 +1,17 @@
 {
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T01:49:44.612Z",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T02:00:08.716Z",
   "summary": {
-    "newEvents": 29,
+    "newEvents": 43,
     "importantFacts": 0,
     "dividendEvents": 1,
     "relationChanges": 0
   },
   "newToday": [
     {
-      "id": "20261223900164",
-      "ticker": "317330",
-      "companyName": "덕산테코피아",
-      "type": "DISCLOSURE",
-      "title": "주식소각결정",
-      "time": "",
-      "sentiment": "NEUTRAL",
-      "meaning": "제목만으로는 내용을 특정하기 어렵습니다 - 아래 원문보기로 확인하세요."
-    },
-    {
-      "id": "20261223900113",
-      "ticker": "381620",
-      "companyName": "제닉스로보틱스",
+      "id": "20261224900125",
+      "ticker": "440110",
+      "companyName": "파두",
       "type": "CONTRACT",
       "title": "단일판매ㆍ공급계약체결",
       "time": "",
@@ -29,99 +19,69 @@
       "meaning": "공급계약 체결 - 매출 확대 관련 긍정적 신호(전체 매출 대비 규모는 원문 확인 필요)"
     },
     {
-      "id": "20261223800170",
-      "ticker": "014830",
-      "companyName": "유니드",
+      "id": "20261224900124",
+      "ticker": "198440",
+      "companyName": "강동씨앤엘",
       "type": "DISCLOSURE",
-      "title": "최대주주등소유주식변동신고서",
+      "title": "주주명부폐쇄기간또는기준일설정",
       "time": "",
       "sentiment": "NEUTRAL",
       "meaning": "제목만으로는 내용을 특정하기 어렵습니다 - 아래 원문보기로 확인하세요."
     },
     {
-      "id": "20261223800162",
-      "ticker": "005870",
-      "companyName": "휴니드테크놀러지스",
-      "type": "CONTRACT",
-      "title": "단일판매ㆍ공급계약체결",
-      "time": "",
-      "sentiment": "POSITIVE",
-      "meaning": "공급계약 체결 - 매출 확대 관련 긍정적 신호(전체 매출 대비 규모는 원문 확인 필요)"
-    },
-    {
-      "id": "20261223800156",
-      "ticker": "022100",
-      "companyName": "포스코DX",
+      "id": "20261224900122",
+      "ticker": "198440",
+      "companyName": "강동씨앤엘",
       "type": "DIVIDEND",
-      "title": "기타경영사항(자율공시)              (배당기준일 안내)",
+      "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정",
       "time": "",
       "sentiment": "NEUTRAL",
       "meaning": "제목만으로는 내용을 특정하기 어렵습니다 - 아래 원문보기로 확인하세요."
     },
     {
-      "id": "20261223800155",
-      "ticker": "022100",
-      "companyName": "포스코DX",
+      "id": "20261224900103",
+      "ticker": "065170",
+      "companyName": "비엘팜텍",
       "type": "DISCLOSURE",
-      "title": "공정거래자율준수프로그램운영현황(안내공시)",
+      "title": "증권발행결과(자율공시)              (제3자배정 유상증자)",
       "time": "",
       "sentiment": "NEUTRAL",
       "meaning": "제목만으로는 내용을 특정하기 어렵습니다 - 아래 원문보기로 확인하세요."
     },
     {
-      "id": "20261223800150",
-      "ticker": "097230",
-      "companyName": "HJ중공업",
+      "id": "20261224900088",
+      "ticker": "049470",
+      "companyName": "비트플래닛",
       "type": "CONTRACT",
-      "title": "단일판매ㆍ공급계약체결",
+      "title": "단일판매ㆍ공급계약체결              (자율공시)",
       "time": "",
       "sentiment": "POSITIVE",
       "meaning": "공급계약 체결 - 매출 확대 관련 긍정적 신호(전체 매출 대비 규모는 원문 확인 필요)"
     },
     {
-      "id": "20261223800121",
-      "ticker": "047050",
-      "companyName": "포스코인터내셔널",
+      "id": "20261224900083",
+      "ticker": "099520",
+      "companyName": "DGI",
       "type": "DISCLOSURE",
-      "title": "기업설명회(IR)개최(안내공시)",
-      "time": "",
-      "sentiment": "NEUTRAL",
-      "meaning": "IR(기업설명회) 개최 안내 - 행정성 공시"
-    },
-    {
-      "id": "20261223800117",
-      "ticker": "035720",
-      "companyName": "카카오",
-      "type": "DISCLOSURE",
-      "title": "회사분할결정(종속회사의주요경영사항)",
-      "time": "",
-      "sentiment": "MIXED",
-      "meaning": "회사 분할 결정 - 목적에 따라 다름"
-    },
-    {
-      "id": "20261223800116",
-      "ticker": "092780",
-      "companyName": "DYP",
-      "type": "DISCLOSURE",
-      "title": "수시공시의무관련사항(공정공시)",
+      "title": "[기재정정]주주총회소집결의              (임시주주총회)",
       "time": "",
       "sentiment": "NEUTRAL",
       "meaning": "제목만으로는 내용을 특정하기 어렵습니다 - 아래 원문보기로 확인하세요."
     },
     {
-      "id": "20261223800114",
-      "ticker": "013580",
-      "companyName": "계룡건설산업",
-      "type": "CONTRACT",
-      "title": "단일판매ㆍ공급계약체결",
+      "id": "20261224900076",
+      "ticker": "477760",
+      "companyName": "디비금융스팩12호",
+      "type": "DISCLOSURE",
+      "title": "기업인수목적회사의예치ㆍ신탁계약내용변경 (정정 등 2건)",
       "time": "",
-      "sentiment": "POSITIVE",
-      "meaning": "공급계약 체결 - 매출 확대 관련 긍정적 신호(전체 매출 대비 규모는 원문 확인 필요)"
+      "sentiment": "NEUTRAL",
+      "meaning": "제목만으로는 내용을 특정하기 어렵습니다 - 아래 원문보기로 확인하세요."
     },
     {
-      "id": "20261223800003",
-      "ticker": "207940",
-      "companyName": "삼성바이오로직스",
+      "id": "20261224900070",
+      "ticker": "364950",
+      "companyName": "에이아이코리아",
       "type": "CONTRACT",
       "title": "[기재정정]단일판매ㆍ공급계약체결",
       "time": "",
@@ -129,240 +89,390 @@
       "meaning": "공급계약 체결 - 매출 확대 관련 긍정적 신호(전체 매출 대비 규모는 원문 확인 필요)"
     },
     {
-      "id": "20261223000110",
-      "ticker": "397030",
-      "companyName": "에이프릴바이오",
-      "type": "INSIDER",
-      "title": "주식등의대량보유상황보고서(일반)",
-      "time": "",
-      "sentiment": "MIXED",
-      "meaning": "5% 이상 대량보유 상황 보고 - 지분 확대/축소 여부는 원문 확인 필요"
-    },
-    {
-      "id": "20261223000107",
-      "ticker": "452190",
-      "companyName": "한빛레이저",
-      "type": "INSIDER",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "time": "",
-      "sentiment": "MIXED",
-      "meaning": "임원ㆍ주요주주 지분 변동 보고 - 매수/매도 여부ㆍ수량은 원문 확인 필요, 내부자 동향 신호"
-    },
-    {
-      "id": "20261223000093",
-      "ticker": "332370",
-      "companyName": "아이디피",
-      "type": "INSIDER",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "time": "",
-      "sentiment": "MIXED",
-      "meaning": "임원ㆍ주요주주 지분 변동 보고 - 매수/매도 여부ㆍ수량은 원문 확인 필요, 내부자 동향 신호"
-    },
-    {
-      "id": "20261223000081",
-      "ticker": "005670",
-      "companyName": "푸드웰",
-      "type": "INSIDER",
-      "title": "주식등의대량보유상황보고서(일반)",
-      "time": "",
-      "sentiment": "MIXED",
-      "meaning": "5% 이상 대량보유 상황 보고 - 지분 확대/축소 여부는 원문 확인 필요"
-    },
-    {
-      "id": "20261223000069",
-      "ticker": "005670",
-      "companyName": "푸드웰",
-      "type": "INSIDER",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서 (정정 등 8건)",
-      "time": "",
-      "sentiment": "MIXED",
-      "meaning": "임원ㆍ주요주주 지분 변동 보고 - 매수/매도 여부ㆍ수량은 원문 확인 필요, 내부자 동향 신호"
-    },
-    {
-      "id": "20261223000047",
-      "ticker": "100840",
-      "companyName": "SNT에너지",
-      "type": "INSIDER",
-      "title": "주식등의대량보유상황보고서(일반)",
-      "time": "",
-      "sentiment": "MIXED",
-      "meaning": "5% 이상 대량보유 상황 보고 - 지분 확대/축소 여부는 원문 확인 필요"
-    },
-    {
-      "id": "20261223000034",
-      "ticker": "480200",
-      "companyName": "인터엑스",
-      "type": "INSIDER",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "time": "",
-      "sentiment": "MIXED",
-      "meaning": "임원ㆍ주요주주 지분 변동 보고 - 매수/매도 여부ㆍ수량은 원문 확인 필요, 내부자 동향 신호"
-    },
-    {
-      "id": "20261223000022",
-      "ticker": "198940",
-      "companyName": "한주라이트메탈",
-      "type": "INSIDER",
-      "title": "주식등의대량보유상황보고서(일반)",
-      "time": "",
-      "sentiment": "MIXED",
-      "meaning": "5% 이상 대량보유 상황 보고 - 지분 확대/축소 여부는 원문 확인 필요"
-    },
-    {
-      "id": "20261223000016",
-      "ticker": "198940",
-      "companyName": "한주라이트메탈",
-      "type": "INSIDER",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "time": "",
-      "sentiment": "MIXED",
-      "meaning": "임원ㆍ주요주주 지분 변동 보고 - 매수/매도 여부ㆍ수량은 원문 확인 필요, 내부자 동향 신호"
-    },
-    {
-      "id": "20261223000009",
-      "ticker": "267080",
-      "companyName": "세븐브로이맥주",
+      "id": "20261224900064",
+      "ticker": "393890",
+      "companyName": "더블유씨피",
       "type": "DISCLOSURE",
-      "title": "[첨부정정]주요사항보고서(감자결정)",
-      "time": "",
-      "sentiment": "MIXED",
-      "meaning": "감자 결정 - 무상감자는 통상 악재, 재무구조 개선 목적이면 다르게 해석될 수 있음"
-    },
-    {
-      "id": "20261223000002",
-      "ticker": "059210",
-      "companyName": "메타바이오메드",
-      "type": "DISCLOSURE",
-      "title": "공개매수결과보고서",
+      "title": "조회공시요구(현저한시황변동)에대한답변(중요정보없음)",
       "time": "",
       "sentiment": "NEUTRAL",
       "meaning": "제목만으로는 내용을 특정하기 어렵습니다 - 아래 원문보기로 확인하세요."
     },
     {
-      "id": "20261222000672",
-      "ticker": "357880",
-      "companyName": "SKAI",
+      "id": "20261224800111",
+      "ticker": "013580",
+      "companyName": "계룡건설산업",
+      "type": "CONTRACT",
+      "title": "[기재정정]단일판매ㆍ공급계약체결",
+      "time": "",
+      "sentiment": "POSITIVE",
+      "meaning": "공급계약 체결 - 매출 확대 관련 긍정적 신호(전체 매출 대비 규모는 원문 확인 필요)"
+    },
+    {
+      "id": "20261224800107",
+      "ticker": "000210",
+      "companyName": "DL",
       "type": "DISCLOSURE",
-      "title": "주요사항보고서(자본으로인정되는채무증권발행결정)",
+      "title": "투자판단관련주요경영사항(자회사의 주요경영사항)",
       "time": "",
       "sentiment": "NEUTRAL",
       "meaning": "제목만으로는 내용을 특정하기 어렵습니다 - 아래 원문보기로 확인하세요."
     },
     {
-      "id": "20261222000671",
-      "ticker": "357880",
-      "companyName": "SKAI",
+      "id": "20261224800104",
+      "ticker": "011000",
+      "companyName": "진원생명과학",
       "type": "DISCLOSURE",
-      "title": "주요사항보고서(전환사채권발행결정)",
+      "title": "투자판단관련주요경영사항",
+      "time": "",
+      "sentiment": "NEUTRAL",
+      "meaning": "DART의 포괄 분류명이라 제목만으로는 내용을 알 수 없습니다 - 아래 원문보기로 확인하세요."
+    },
+    {
+      "id": "20261224800102",
+      "ticker": "450080",
+      "companyName": "에코프로머티",
+      "type": "DISCLOSURE",
+      "title": "최대주주등소유주식변동신고서",
+      "time": "",
+      "sentiment": "NEUTRAL",
+      "meaning": "제목만으로는 내용을 특정하기 어렵습니다 - 아래 원문보기로 확인하세요."
+    },
+    {
+      "id": "20261224800094",
+      "ticker": "375500",
+      "companyName": "DL이앤씨",
+      "type": "DISCLOSURE",
+      "title": "투자판단관련주요경영사항",
+      "time": "",
+      "sentiment": "NEUTRAL",
+      "meaning": "DART의 포괄 분류명이라 제목만으로는 내용을 알 수 없습니다 - 아래 원문보기로 확인하세요."
+    },
+    {
+      "id": "20261224800087",
+      "ticker": "020120",
+      "companyName": "키다리스튜디오",
+      "type": "MANAGEMENT_CHANGE",
+      "title": "대표이사(대표집행임원)변경(안내공시)",
+      "time": "",
+      "sentiment": "MIXED",
+      "meaning": "대표이사 변경 - 배경에 따라 호재/악재가 갈림"
+    },
+    {
+      "id": "20261224800073",
+      "ticker": "047040",
+      "companyName": "대우건설",
+      "type": "CONTRACT",
+      "title": "[기재정정]단일판매ㆍ공급계약체결",
+      "time": "",
+      "sentiment": "POSITIVE",
+      "meaning": "공급계약 체결 - 매출 확대 관련 긍정적 신호(전체 매출 대비 규모는 원문 확인 필요)"
+    },
+    {
+      "id": "20261224800071",
+      "ticker": "001570",
+      "companyName": "금양",
+      "type": "DISCLOSURE",
+      "title": "[기재정정]타법인주식및출자증권취득결정",
+      "time": "",
+      "sentiment": "MIXED",
+      "meaning": "타법인 지분 취득 - M&A·투자 목적에 따라 다름"
+    },
+    {
+      "id": "20261224800068",
+      "ticker": "084870",
+      "companyName": "티비에이치글로벌",
+      "type": "DISCLOSURE",
+      "title": "최대주주등소유주식변동신고서",
+      "time": "",
+      "sentiment": "NEUTRAL",
+      "meaning": "제목만으로는 내용을 특정하기 어렵습니다 - 아래 원문보기로 확인하세요."
+    },
+    {
+      "id": "20261224800067",
+      "ticker": "003220",
+      "companyName": "대원제약",
+      "type": "DISCLOSURE",
+      "title": "투자판단관련주요경영사항              (파도원정(DW4421) 식품의약품안전처 국내 품목허가 신청)",
+      "time": "",
+      "sentiment": "NEUTRAL",
+      "meaning": "제목만으로는 내용을 특정하기 어렵습니다 - 아래 원문보기로 확인하세요."
+    },
+    {
+      "id": "20261224800065",
+      "ticker": "249420",
+      "companyName": "일동제약",
+      "type": "DISCLOSURE",
+      "title": "투자판단관련주요경영사항",
+      "time": "",
+      "sentiment": "NEUTRAL",
+      "meaning": "DART의 포괄 분류명이라 제목만으로는 내용을 알 수 없습니다 - 아래 원문보기로 확인하세요."
+    },
+    {
+      "id": "20261224800058",
+      "ticker": "036460",
+      "companyName": "한국가스공사",
+      "type": "DISCLOSURE",
+      "title": "풍문또는보도에대한해명(미확정)",
+      "time": "",
+      "sentiment": "NEUTRAL",
+      "meaning": "제목만으로는 내용을 특정하기 어렵습니다 - 아래 원문보기로 확인하세요."
+    },
+    {
+      "id": "20261224800055",
+      "ticker": "079550",
+      "companyName": "LIG디펜스앤에어로스페이스",
+      "type": "CONTRACT",
+      "title": "단일판매ㆍ공급계약체결",
+      "time": "",
+      "sentiment": "POSITIVE",
+      "meaning": "공급계약 체결 - 매출 확대 관련 긍정적 신호(전체 매출 대비 규모는 원문 확인 필요)"
+    },
+    {
+      "id": "20261224800004",
+      "ticker": "402340",
+      "companyName": "SK스퀘어",
+      "type": "DISCLOSURE",
+      "title": "투자판단관련주요경영사항(자회사의 주요경영사항)",
+      "time": "",
+      "sentiment": "NEUTRAL",
+      "meaning": "제목만으로는 내용을 특정하기 어렵습니다 - 아래 원문보기로 확인하세요."
+    },
+    {
+      "id": "20261224800002",
+      "ticker": "035250",
+      "companyName": "강원랜드",
+      "type": "DISCLOSURE",
+      "title": "[기재정정]신규시설투자등(자율공시)",
+      "time": "",
+      "sentiment": "NEUTRAL",
+      "meaning": "제목만으로는 내용을 특정하기 어렵습니다 - 아래 원문보기로 확인하세요."
+    },
+    {
+      "id": "20261224800001",
+      "ticker": "000660",
+      "companyName": "SK하이닉스",
+      "type": "DISCLOSURE",
+      "title": "투자판단관련주요경영사항",
+      "time": "",
+      "sentiment": "NEUTRAL",
+      "meaning": "DART의 포괄 분류명이라 제목만으로는 내용을 알 수 없습니다 - 아래 원문보기로 확인하세요."
+    },
+    {
+      "id": "20261224000122",
+      "ticker": "479880",
+      "companyName": "한국제15호스팩",
+      "type": "INSIDER",
+      "title": "주식등의대량보유상황보고서(약식)",
+      "time": "",
+      "sentiment": "MIXED",
+      "meaning": "5% 이상 대량보유 상황 보고 - 지분 확대/축소 여부는 원문 확인 필요"
+    },
+    {
+      "id": "20261224000121",
+      "ticker": "478390",
+      "companyName": "KB제29호스팩",
+      "type": "INSIDER",
+      "title": "주식등의대량보유상황보고서(약식)",
+      "time": "",
+      "sentiment": "MIXED",
+      "meaning": "5% 이상 대량보유 상황 보고 - 지분 확대/축소 여부는 원문 확인 필요"
+    },
+    {
+      "id": "20261224000112",
+      "ticker": "043260",
+      "companyName": "성호전자",
+      "type": "DISCLOSURE",
+      "title": "주요사항보고서(자기전환사채만기전취득결정)",
       "time": "",
       "sentiment": "MIXED",
       "meaning": "자금조달(증자/CB/BW) 결정 - 주식 물량 증가로 단기 악재일 수 있으나 조달 목적에 따라 다름"
     },
     {
-      "id": "20261222000670",
-      "ticker": "357880",
-      "companyName": "SKAI",
+      "id": "20261224000111",
+      "ticker": "058430",
+      "companyName": "포스코스틸리온",
+      "type": "INSIDER",
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "time": "",
+      "sentiment": "MIXED",
+      "meaning": "임원ㆍ주요주주 지분 변동 보고 - 매수/매도 여부ㆍ수량은 원문 확인 필요, 내부자 동향 신호"
+    },
+    {
+      "id": "20261224000107",
+      "ticker": "003670",
+      "companyName": "포스코퓨처엠",
+      "type": "INSIDER",
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "time": "",
+      "sentiment": "MIXED",
+      "meaning": "임원ㆍ주요주주 지분 변동 보고 - 매수/매도 여부ㆍ수량은 원문 확인 필요, 내부자 동향 신호"
+    },
+    {
+      "id": "20261224000105",
+      "ticker": "318000",
+      "companyName": "KBG",
+      "type": "INSIDER",
+      "title": "주식등의대량보유상황보고서(일반)",
+      "time": "",
+      "sentiment": "MIXED",
+      "meaning": "5% 이상 대량보유 상황 보고 - 지분 확대/축소 여부는 원문 확인 필요"
+    },
+    {
+      "id": "20261224000100",
+      "ticker": "005440",
+      "companyName": "현대지에프홀딩스",
       "type": "DISCLOSURE",
-      "title": "주요사항보고서(유형자산양수결정)",
+      "title": "[첨부정정]주요사항보고서(회사합병결정)",
+      "time": "",
+      "sentiment": "MIXED",
+      "meaning": "합병 결정 - 목적/비율에 따라 다름"
+    },
+    {
+      "id": "20261224000095",
+      "ticker": "299030",
+      "companyName": "하나기술",
+      "type": "INSIDER",
+      "title": "주식등의대량보유상황보고서(일반)",
+      "time": "",
+      "sentiment": "MIXED",
+      "meaning": "5% 이상 대량보유 상황 보고 - 지분 확대/축소 여부는 원문 확인 필요"
+    },
+    {
+      "id": "20261224000092",
+      "ticker": "204270",
+      "companyName": "제이앤티씨",
+      "type": "INSIDER",
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "time": "",
+      "sentiment": "MIXED",
+      "meaning": "임원ㆍ주요주주 지분 변동 보고 - 매수/매도 여부ㆍ수량은 원문 확인 필요, 내부자 동향 신호"
+    },
+    {
+      "id": "20261224000084",
+      "ticker": "318010",
+      "companyName": "팜스빌",
+      "type": "INSIDER",
+      "title": "주식등의대량보유상황보고서(일반)",
+      "time": "",
+      "sentiment": "MIXED",
+      "meaning": "5% 이상 대량보유 상황 보고 - 지분 확대/축소 여부는 원문 확인 필요"
+    },
+    {
+      "id": "20261224000083",
+      "ticker": "450080",
+      "companyName": "에코프로머티",
+      "type": "INSIDER",
+      "title": "주식등의대량보유상황보고서(일반)",
+      "time": "",
+      "sentiment": "MIXED",
+      "meaning": "5% 이상 대량보유 상황 보고 - 지분 확대/축소 여부는 원문 확인 필요"
+    },
+    {
+      "id": "20261224000075",
+      "ticker": "450080",
+      "companyName": "에코프로머티",
+      "type": "INSIDER",
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "time": "",
+      "sentiment": "MIXED",
+      "meaning": "임원ㆍ주요주주 지분 변동 보고 - 매수/매도 여부ㆍ수량은 원문 확인 필요, 내부자 동향 신호"
+    },
+    {
+      "id": "20261224000061",
+      "ticker": "084850",
+      "companyName": "아이티엠반도체",
+      "type": "DISCLOSURE",
+      "title": "[기재정정]주요사항보고서(자본으로인정되는채무증권발행결정)",
       "time": "",
       "sentiment": "NEUTRAL",
       "meaning": "제목만으로는 내용을 특정하기 어렵습니다 - 아래 원문보기로 확인하세요."
     },
     {
-      "id": "20261222000669",
-      "ticker": "372800",
-      "companyName": "아이티아이즈",
+      "id": "20261224000060",
+      "ticker": "033780",
+      "companyName": "케이티앤지",
+      "type": "INSIDER",
+      "title": "[기재정정]주식등의대량보유상황보고서(약식)",
+      "time": "",
+      "sentiment": "MIXED",
+      "meaning": "5% 이상 대량보유 상황 보고 - 지분 확대/축소 여부는 원문 확인 필요"
+    },
+    {
+      "id": "20261224000057",
+      "ticker": "084870",
+      "companyName": "티비에이치글로벌",
+      "type": "INSIDER",
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "time": "",
+      "sentiment": "MIXED",
+      "meaning": "임원ㆍ주요주주 지분 변동 보고 - 매수/매도 여부ㆍ수량은 원문 확인 필요, 내부자 동향 신호"
+    },
+    {
+      "id": "20261224000002",
+      "ticker": "069510",
+      "companyName": "에스텍",
+      "type": "DISCLOSURE",
+      "title": "공개매수설명서",
+      "time": "",
+      "sentiment": "NEUTRAL",
+      "meaning": "제목만으로는 내용을 특정하기 어렵습니다 - 아래 원문보기로 확인하세요."
+    },
+    {
+      "id": "20261224000001",
+      "ticker": "069510",
+      "companyName": "에스텍",
+      "type": "DISCLOSURE",
+      "title": "공개매수신고서",
+      "time": "",
+      "sentiment": "NEUTRAL",
+      "meaning": "제목만으로는 내용을 특정하기 어렵습니다 - 아래 원문보기로 확인하세요."
+    },
+    {
+      "id": "20261223000794",
+      "ticker": "083470",
+      "companyName": "이엠앤아이",
       "type": "DISCLOSURE",
       "title": "주요사항보고서(유상증자결정)",
       "time": "",
       "sentiment": "MIXED",
       "meaning": "자금조달(증자/CB/BW) 결정 - 주식 물량 증가로 단기 악재일 수 있으나 조달 목적에 따라 다름"
-    },
-    {
-      "id": "20261222000668",
-      "ticker": "347860",
-      "companyName": "알체라",
-      "type": "DISCLOSURE",
-      "title": "[기재정정]주요사항보고서(자기전환사채만기전취득결정)",
-      "time": "",
-      "sentiment": "MIXED",
-      "meaning": "자금조달(증자/CB/BW) 결정 - 주식 물량 증가로 단기 악재일 수 있으나 조달 목적에 따라 다름"
-    },
-    {
-      "id": "20261222000667",
-      "ticker": "267080",
-      "companyName": "세븐브로이맥주",
-      "type": "DISCLOSURE",
-      "title": "[기재정정]주요사항보고서(감자결정)",
-      "time": "",
-      "sentiment": "MIXED",
-      "meaning": "감자 결정 - 무상감자는 통상 악재, 재무구조 개선 목적이면 다르게 해석될 수 있음"
     }
   ],
   "myStockRadar": [
     {
-      "ticker": "357880",
-      "companyName": "SKAI",
+      "ticker": "450080",
+      "companyName": "에코프로머티",
       "changeCount": 3,
       "level": "RED"
     },
     {
-      "ticker": "022100",
-      "companyName": "포스코DX",
+      "ticker": "198440",
+      "companyName": "강동씨앤엘",
       "changeCount": 2,
       "level": "ORANGE"
     },
     {
-      "ticker": "267080",
-      "companyName": "세븐브로이맥주",
+      "ticker": "084870",
+      "companyName": "티비에이치글로벌",
       "changeCount": 2,
       "level": "ORANGE"
     },
     {
-      "ticker": "005670",
-      "companyName": "푸드웰",
+      "ticker": "069510",
+      "companyName": "에스텍",
       "changeCount": 2,
       "level": "ORANGE"
     },
     {
-      "ticker": "198940",
-      "companyName": "한주라이트메탈",
-      "changeCount": 2,
-      "level": "ORANGE"
-    },
-    {
-      "ticker": "097230",
-      "companyName": "HJ중공업",
+      "ticker": "440110",
+      "companyName": "파두",
       "changeCount": 1,
       "level": "ORANGE"
     },
     {
-      "ticker": "014830",
-      "companyName": "유니드",
-      "changeCount": 1,
-      "level": "ORANGE"
-    },
-    {
-      "ticker": "005870",
-      "companyName": "휴니드테크놀러지스",
-      "changeCount": 1,
-      "level": "ORANGE"
-    },
-    {
-      "ticker": "317330",
-      "companyName": "덕산테코피아",
-      "changeCount": 1,
-      "level": "ORANGE"
-    },
-    {
-      "ticker": "092780",
-      "companyName": "DYP",
-      "changeCount": 1,
-      "level": "ORANGE"
-    },
-    {
-      "ticker": "381620",
-      "companyName": "제닉스로보틱스",
+      "ticker": "065170",
+      "companyName": "비엘팜텍",
       "changeCount": 1,
       "level": "ORANGE"
     },
@@ -373,68 +483,188 @@
       "level": "ORANGE"
     },
     {
-      "ticker": "047050",
-      "companyName": "포스코인터내셔널",
+      "ticker": "000210",
+      "companyName": "DL",
       "changeCount": 1,
       "level": "ORANGE"
     },
     {
-      "ticker": "035720",
-      "companyName": "카카오",
+      "ticker": "011000",
+      "companyName": "진원생명과학",
       "changeCount": 1,
       "level": "ORANGE"
     },
     {
-      "ticker": "207940",
-      "companyName": "삼성바이오로직스",
+      "ticker": "375500",
+      "companyName": "DL이앤씨",
       "changeCount": 1,
       "level": "ORANGE"
     },
     {
-      "ticker": "372800",
-      "companyName": "아이티아이즈",
+      "ticker": "049470",
+      "companyName": "비트플래닛",
       "changeCount": 1,
       "level": "ORANGE"
     },
     {
-      "ticker": "347860",
-      "companyName": "알체라",
+      "ticker": "477760",
+      "companyName": "디비금융스팩12호",
       "changeCount": 1,
       "level": "ORANGE"
     },
     {
-      "ticker": "397030",
-      "companyName": "에이프릴바이오",
+      "ticker": "099520",
+      "companyName": "DGI",
       "changeCount": 1,
       "level": "ORANGE"
     },
     {
-      "ticker": "452190",
-      "companyName": "한빛레이저",
+      "ticker": "020120",
+      "companyName": "키다리스튜디오",
       "changeCount": 1,
       "level": "ORANGE"
     },
     {
-      "ticker": "332370",
-      "companyName": "아이디피",
+      "ticker": "001570",
+      "companyName": "금양",
       "changeCount": 1,
       "level": "ORANGE"
     },
     {
-      "ticker": "100840",
-      "companyName": "SNT에너지",
+      "ticker": "364950",
+      "companyName": "에이아이코리아",
       "changeCount": 1,
       "level": "ORANGE"
     },
     {
-      "ticker": "480200",
-      "companyName": "인터엑스",
+      "ticker": "047040",
+      "companyName": "대우건설",
       "changeCount": 1,
       "level": "ORANGE"
     },
     {
-      "ticker": "059210",
-      "companyName": "메타바이오메드",
+      "ticker": "003220",
+      "companyName": "대원제약",
+      "changeCount": 1,
+      "level": "ORANGE"
+    },
+    {
+      "ticker": "249420",
+      "companyName": "일동제약",
+      "changeCount": 1,
+      "level": "ORANGE"
+    },
+    {
+      "ticker": "079550",
+      "companyName": "LIG디펜스앤에어로스페이스",
+      "changeCount": 1,
+      "level": "ORANGE"
+    },
+    {
+      "ticker": "393890",
+      "companyName": "더블유씨피",
+      "changeCount": 1,
+      "level": "ORANGE"
+    },
+    {
+      "ticker": "036460",
+      "companyName": "한국가스공사",
+      "changeCount": 1,
+      "level": "ORANGE"
+    },
+    {
+      "ticker": "402340",
+      "companyName": "SK스퀘어",
+      "changeCount": 1,
+      "level": "ORANGE"
+    },
+    {
+      "ticker": "000660",
+      "companyName": "SK하이닉스",
+      "changeCount": 1,
+      "level": "ORANGE"
+    },
+    {
+      "ticker": "035250",
+      "companyName": "강원랜드",
+      "changeCount": 1,
+      "level": "ORANGE"
+    },
+    {
+      "ticker": "043260",
+      "companyName": "성호전자",
+      "changeCount": 1,
+      "level": "ORANGE"
+    },
+    {
+      "ticker": "005440",
+      "companyName": "현대지에프홀딩스",
+      "changeCount": 1,
+      "level": "ORANGE"
+    },
+    {
+      "ticker": "084850",
+      "companyName": "아이티엠반도체",
+      "changeCount": 1,
+      "level": "ORANGE"
+    },
+    {
+      "ticker": "083470",
+      "companyName": "이엠앤아이",
+      "changeCount": 1,
+      "level": "ORANGE"
+    },
+    {
+      "ticker": "479880",
+      "companyName": "한국제15호스팩",
+      "changeCount": 1,
+      "level": "ORANGE"
+    },
+    {
+      "ticker": "478390",
+      "companyName": "KB제29호스팩",
+      "changeCount": 1,
+      "level": "ORANGE"
+    },
+    {
+      "ticker": "058430",
+      "companyName": "포스코스틸리온",
+      "changeCount": 1,
+      "level": "ORANGE"
+    },
+    {
+      "ticker": "003670",
+      "companyName": "포스코퓨처엠",
+      "changeCount": 1,
+      "level": "ORANGE"
+    },
+    {
+      "ticker": "318000",
+      "companyName": "KBG",
+      "changeCount": 1,
+      "level": "ORANGE"
+    },
+    {
+      "ticker": "299030",
+      "companyName": "하나기술",
+      "changeCount": 1,
+      "level": "ORANGE"
+    },
+    {
+      "ticker": "204270",
+      "companyName": "제이앤티씨",
+      "changeCount": 1,
+      "level": "ORANGE"
+    },
+    {
+      "ticker": "318010",
+      "companyName": "팜스빌",
+      "changeCount": 1,
+      "level": "ORANGE"
+    },
+    {
+      "ticker": "033780",
+      "companyName": "케이티앤지",
       "changeCount": 1,
       "level": "ORANGE"
     }
